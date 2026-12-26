@@ -1,0 +1,33 @@
+h2{font-size:clamp(30px,7vw,44px);margin-bottom:20px}
+h3{font-size:24px;color:var(--muted);margin:28px 0 12px;text-align:center}
+
+/* Hero */
+.hero{max-width:none;text-align:center;padding-top:16px;background:radial-gradient(circle at 50% 30%,#4a4c49,var(--bg) 70%)}
+.hero img{width:min(460px,100%);margin:auto;-webkit-mask-image:radial-gradient(closest-side,#000 75%,transparent);mask-image:radial-gradient(closest-side,#000 75%,transparent)}
+.hero h1{font-size:clamp(38px,10vw,72px)}
+.hero p{color:var(--muted);margin:8px 0 24px}
+
+/* Tombol */
+.btn{display:inline-block;padding:13px 28px;background:var(--gold);color:#111;font-weight:600;text-decoration:none}
+.btn:hover{filter:brightness(1.1)}
+.btn.alt{background:var(--red);color:#fff}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+
+/* Struktur clan */
+.chief{max-width:320px;margin:auto;padding:20px;text-align:center;background:var(--panel);border:2px solid var(--gold)}
+.chief span{color:var(--gold);font-weight:600}
+.chief b{display:block;font-size:36px}
+.squad{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.squad li{padding:18px;text-align:center;font-size:26px;background:var(--panel);border-top:4px solid var(--red)}
+
+/* Galeri */
+.gallery{columns:2;column-gap:10px}
+.gallery img{width:100%;margin-bottom:10px;cursor:pointer;break-inside:avoid}
+@media(min-width:720px){.gallery{columns:3}}
+
+/* Foto besar */
+dialog{margin:auto;border:0;background:none;max-width:95vw}
+dialog img{max-height:90vh;margin:auto}
+dialog::backdrop{background:#000d}
+
+footer{text-align:center;padding:24px;color:var(--muted);background:#000;font-size:14px}
